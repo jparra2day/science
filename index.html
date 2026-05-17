@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SkillBridge Science Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">SB</div>
+      <div>
+        <h1>SkillBridge Science Practice</h1>
+        <p>Stage 5 • Interactive exam practice</p>
+      </div>
+    </div>
+    <div class="score-card">
+      <span>Progress Score</span>
+      <strong id="smartScore">0</strong>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Skills</h2>
+      <nav id="skillList"></nav>
+      <button id="resetBtn" class="ghost">Reset progress</button>
+    </aside>
+
+    <section class="content">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Original learning interface</p>
+          <h2 id="skillTitle">Choose a skill</h2>
+          <p id="skillIntro">Practice science questions from your uploaded Stage 5 paper. Get instant feedback and track your progress.</p>
+        </div>
+        <div class="ring">
+          <span id="skillPercent">0%</span>
+          <small>complete</small>
+        </div>
+      </div>
+
+      <div id="questionArea" class="question-area"></div>
+    </section>
+  </main>
+
+  <template id="questionTemplate">
+    <article class="question-card">
+      <div class="question-head">
+        <span class="pill"></span>
+        <span class="marks"></span>
+      </div>
+      <div class="visual"></div>
+      <h3 class="prompt"></h3>
+      <div class="answer-zone"></div>
+      <div class="feedback" aria-live="polite"></div>
+      <div class="actions">
+        <button class="check">Check answer</button>
+        <button class="show ghost">Show answer</button>
+      </div>
+    </article>
+  </template>
+
+  <footer>
+    Built as an original practice site from the uploaded science paper. Not affiliated with IXL or Cambridge.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
